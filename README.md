@@ -85,3 +85,12 @@ Depois, execute a classe `school.sptech.Main` pela sua IDE, com o diretório de
 trabalho definido como `Pokemon`. A aplicação abre a janela de batalha e
 atualiza o placar do jogador no banco ao vencer ou perder (quando há um
 registro correspondente).
+
+
+## Arquitetura do Sistema (C4 - Componentes)
+
+![Arquitetura de Componentes - C4 Nível 3](docs/arquitetura-c4-componentes.svg)
+
+## Diagrama de Classes (Camada Model)
+
+![Diagrama de Classes da camada Model](docs/diagrama-classes-model.svg)
